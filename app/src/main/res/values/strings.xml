@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hitstar</string>
+    <string name="scan_instruction">Point at a card\'s QR code to play</string>
+    <string name="reveal_answer">Reveal Answer</string>
+    <string name="hide_answer">Hide Answer</string>
+    <string name="sent_by">Sent by %s</string>
+    <string name="rating_label">Rating: %d / 10</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_rescan">Scan Next Card</string>
+    <string name="error_spotify_not_installed">Spotify is not installed. Please install it from the Play Store.</string>
+    <string name="error_spotify_not_logged_in">Please log into Spotify and try again.</string>
+    <string name="error_connection_failed">Could not connect to Spotify. Check that the app is open.</string>
+    <string name="connecting_to_spotify">Connecting to Spotify…</string>
+    <string name="permission_camera_rationale">Camera access is required to scan card QR codes.</string>
+</resources>

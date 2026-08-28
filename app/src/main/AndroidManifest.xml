@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ── Permissions ──────────────────────────────────────────────────────── -->
+
+    <!-- Required by CameraX for QR scanning -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- Required by Spotify App Remote SDK for IPC communication -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- ── Package Visibility (Android 11+ / API 30+) ───────────────────────── -->
+    <!--
+        Without this <queries> block, Android 11+ will block our app from
+        seeing the Spotify package via the intent system, causing
+        SpotifyAppRemote.connect() to fail with CouldNotFindSpotifyApp.
+    -->
+    <queries>
+        <package android:name="com.spotify.music" />
+    </queries>
+
+    <application
+        android:name=".HitstarApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Hitstar">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>
