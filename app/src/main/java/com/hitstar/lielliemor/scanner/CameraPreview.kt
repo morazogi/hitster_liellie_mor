@@ -58,7 +58,6 @@ fun CameraPreview(
     modifier: Modifier = Modifier,
     onQrScanned: (songId: String) -> Unit,
 ) {
-    val context       = LocalContext.current
     val lifecycleOwner = LocalLifecycleOwner.current
 
     // ── Background executor for image analysis ────────────────────────────────

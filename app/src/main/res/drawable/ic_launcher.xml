@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A deep purple background -->
+    <path
+        android:fillColor="#0C0C1A"
+        android:pathData="M0,0 h108 v108 h-108 z"/>
+    <!-- A warm gold star in the center -->
+    <path
+        android:fillColor="#FFFFBB38"
+        android:pathData="M54,15 L66,42 L95,42 L71,60 L80,88 L54,71 L28,88 L37,60 L13,42 L42,42 Z"/>
+</vector>

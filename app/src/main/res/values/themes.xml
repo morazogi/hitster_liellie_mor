@@ -5,7 +5,7 @@
         The Compose-based HitstarTheme (ui/theme/Theme.kt) is the primary styling layer.
         This XML theme is used by the OS window chrome (status bar, navigation bar).
     -->
-    <style name="Theme.Hitstar" parent="android:Theme.Material.NoTitleBar">
+    <style name="Theme.Hitstar" parent="android:Theme.Material.NoActionBar">
         <!-- Window background matches the dark Compose surface to prevent white flash on launch -->
         <item name="android:windowBackground">@android:color/black</item>
         <item name="android:windowNoTitle">true</item>

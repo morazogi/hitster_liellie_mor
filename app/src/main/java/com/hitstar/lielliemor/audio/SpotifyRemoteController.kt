@@ -213,15 +213,14 @@ class SpotifyRemoteController(
         val remote = spotifyAppRemote ?: return
 
         playerStateSubscription?.cancel()
-        playerStateSubscription = remote.playerApi
-            .subscribeToPlayerState()
-            .setEventCallback { playerState ->
-                syncStateFromSpotify(playerState)
-            }
-            .setErrorCallback { error ->
-                Log.e(TAG, "PlayerState subscription error: ${error.message}")
-                // Subscription errors are non-fatal; the connection itself is still alive.
-            }
+        
+        val subscription = remote.playerApi.subscribeToPlayerState() as com.spotify.protocol.client.Subscription<PlayerState>
+        subscription.setEventCallback { playerState ->
+            syncStateFromSpotify(playerState)
+        }.setErrorCallback { error ->
+            Log.e(TAG, "PlayerState subscription error: ${error.message}")
+        }
+        playerStateSubscription = subscription
     }
 
     /**
